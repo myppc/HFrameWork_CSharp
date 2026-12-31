@@ -1,0 +1,12 @@
+{
+  "name": "UnityToolkit.GameBridge.Editor",
+  "rootNamespace": "UnityToolkit.Editor",
+  "references": [
+    "UnityToolkit.GameBridge"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "defineConstraints": [],
+  "autoReferenced": true
+}

@@ -1,0 +1,55 @@
+﻿分层	文件名	功能	工程内路径
+编辑器	BindingTipsChecks.cs	组件绑定与提示框自检	Assets/UnityToolkit/Editor/Binding/BindingTipsChecks.cs
+编辑器	ComponentGroupEditor.cs	组件组面板、选择器和复制调用	Assets/UnityToolkit/Editor/Binding/ComponentGroupEditor.cs
+编辑器	ToolkitConfigCheck.cs	窗口和资源配置校验	Assets/UnityToolkit/Editor/Configuration/ToolkitConfigCheck.cs
+编辑器	EventTimerChecks.cs	事件系统与计时器自检	Assets/UnityToolkit/Editor/Events/EventTimerChecks.cs
+编辑器	CodePreviewWindow.cs	语言编号常量预览	Assets/UnityToolkit/Editor/Langue/CodePreviewWindow.cs
+编辑器	LangueChecks.cs	多语言校验用例	Assets/UnityToolkit/Editor/Langue/LangueChecks.cs
+编辑器	LangueHelper.cs	多语言表解析、合并、检查和编号生成	Assets/UnityToolkit/Editor/Langue/LangueHelper.cs
+编辑器	LangueSetterDraw.cs	语言绑定检查器	Assets/UnityToolkit/Editor/Langue/LangueSetterDraw.cs
+编辑器	LangueWindow.cs	语言表管理窗口	Assets/UnityToolkit/Editor/Langue/LangueWindow.cs
+编辑器	SimpleExcelReader.cs	读取 Excel 表格	Assets/UnityToolkit/Editor/Langue/SimpleExcelReader.cs
+编辑器	LoggingChecks.cs	日志输出与文件行为自检	Assets/UnityToolkit/Editor/Logging/LoggingChecks.cs
+编辑器	PoolScrollChecks.cs	对象池与循环列表自检	Assets/UnityToolkit/Editor/Pooling/PoolScrollChecks.cs
+编辑器	ProfilerExportTool.cs	性能数据聚合、线程、回读和分配栈导出	Assets/UnityToolkit/Editor/Profiler/ProfilerExportTool.cs
+编辑器	ProfilerExportWindow.cs	性能录制、选择帧段与导出界面	Assets/UnityToolkit/Editor/Profiler/ProfilerExportWindow.cs
+编辑器	SaveChecks.cs	保存、恢复、迁移与故障回归	Assets/UnityToolkit/Editor/Save/SaveChecks.cs
+编辑器	TipTools.cs	在场景创建悬停示例	Assets/UnityToolkit/Editor/Tips/TipTools.cs
+编辑器	ToolkitChecks.cs	全套检查与打开示例场景菜单	Assets/UnityToolkit/Editor/ToolkitChecks.cs
+本机调试	GameBridgeWindow.cs	本机只读控制面板和场景查询示例	Assets/UnityToolkit/GameBridge/Editor/GameBridgeWindow.cs
+本机调试	GameBridge.cs	注册、路由、权限与调试会话	Assets/UnityToolkit/GameBridge/Runtime/GameBridge.cs
+本机调试	GameBridgeBuiltins.cs	通用调试接口	Assets/UnityToolkit/GameBridge/Runtime/GameBridgeBuiltins.cs
+本机调试	GameBridgeHttpServer.cs	本机监听、请求队列与主线程调度	Assets/UnityToolkit/GameBridge/Runtime/GameBridgeHttpServer.cs
+本机调试	GameBridgeJson.cs	调试协议 JSON 读写	Assets/UnityToolkit/GameBridge/Runtime/GameBridgeJson.cs
+本机调试	GameBridgeProtocol.cs	协议、请求参数与接口定义	Assets/UnityToolkit/GameBridge/Runtime/GameBridgeProtocol.cs
+本机调试	GameBridgeSelfTest.cs	离线协议自检	Assets/UnityToolkit/GameBridge/Runtime/GameBridgeSelfTest.cs
+运行时	ComponentGroup.cs	按键绑定引用、增量收集与嵌套组	Assets/UnityToolkit/Runtime/Binding/ComponentGroup.cs
+运行时	PerfSampler.cs	逐段耗时统计与报告	Assets/UnityToolkit/Runtime/Diagnostics/PerfSampler.cs
+运行时	ProfilerHelper.cs	采样标记与秒表工具	Assets/UnityToolkit/Runtime/Diagnostics/ProfilerHelper.cs
+运行时	EventBus.cs	强类型事件、订阅、发送、分组清理与事件管理入口	Assets/UnityToolkit/Runtime/Events/EventBus.cs
+运行时	Langue.cs	整数和长整型词条、格式化与语言切换	Assets/UnityToolkit/Runtime/Langue/Langue.cs
+运行时	LangueJson.cs	语言词典 JSON 读写	Assets/UnityToolkit/Runtime/Langue/LangueJson.cs
+运行时	LangueLoader.cs	词典运行时载入	Assets/UnityToolkit/Runtime/Langue/LangueLoader.cs
+运行时	LangueSetter.cs	uGUI 与 TMP 文本绑定及输入占位符	Assets/UnityToolkit/Runtime/Langue/LangueSetter.cs
+运行时	Loger.cs	日志选项、输出、文件轮转与清理	Assets/UnityToolkit/Runtime/Logging/Loger.cs
+运行时	GameObjectPool.cs	实例借出、回收、分帧预热和释放	Assets/UnityToolkit/Runtime/Pooling/GameObjectPool.cs
+运行时	ResLoader.cs	同步异步加载、缓存、图集与过期请求保护	Assets/UnityToolkit/Runtime/ResourcesAPI/ResLoader.cs
+运行时	ResourceMapping.cs	资源类型、资源键与路径配置	Assets/UnityToolkit/Runtime/ResourcesAPI/ResourceMapping.cs
+运行时	SaveFiles.cs	文件提交、完整性校验、双代回退和索引重建	Assets/UnityToolkit/Runtime/Save/SaveFiles.cs
+运行时	SaveStore.cs	存档槽接口、主线程快照与版本迁移	Assets/UnityToolkit/Runtime/Save/SaveStore.cs
+运行时	SceneMgr.cs	场景切换、异步加载、进度、失败回退和加载后端	Assets/UnityToolkit/Runtime/Scene/SceneMgr.cs
+运行时	StaggerDispatcher.cs	分帧队列、连续步骤与分阶段流水线	Assets/UnityToolkit/Runtime/Scheduling/StaggerDispatcher.cs
+运行时	StaggerDispatcherComponent.cs	按帧驱动、暂停与收尾	Assets/UnityToolkit/Runtime/Scheduling/StaggerDispatcherComponent.cs
+运行时	InfiniteScroll.cs	虚拟列表、滚动定位与可视范围	Assets/UnityToolkit/Runtime/Scrolling/InfiniteScroll.cs
+运行时	InfiniteScrollCell.cs	列表单元生命周期与复用校验	Assets/UnityToolkit/Runtime/Scrolling/InfiniteScrollCell.cs
+运行时	Timer.cs	定时、暂停、恢复、循环与取消	Assets/UnityToolkit/Runtime/Timing/Timer.cs
+运行时	TimerManager.cs	定时器集中驱动与注册	Assets/UnityToolkit/Runtime/Timing/TimerManager.cs
+运行时	TipContent.cs	组合提示内容与简详状态	Assets/UnityToolkit/Runtime/Tips/TipContent.cs
+运行时	TipPresenter.cs	提示布局、对象复用、跟随、屏幕限位与分栏	Assets/UnityToolkit/Runtime/Tips/TipPresenter.cs
+运行时	TipTrigger.cs	悬停、移动、滚轮和退出	Assets/UnityToolkit/Runtime/Tips/TipTrigger.cs
+运行时	BaseUI.cs	界面及子组件基类、关闭等待与生命周期	Assets/UnityToolkit/Runtime/UI/BaseUI.cs
+运行时	ItemBaseUI.cs	列表项基类	Assets/UnityToolkit/Runtime/UI/ItemBaseUI.cs
+运行时	UIConfig.cs	窗口 ID、资源、层级与开关配置	Assets/UnityToolkit/Runtime/UI/UIConfig.cs
+运行时	UIMgr.cs	窗口注册、预热、显示、焦点、栈顺序与关闭	Assets/UnityToolkit/Runtime/UI/UIMgr.cs
+示例	SaveSlotsExample.cs	可运行的多存档槽菜单	Assets/UnityToolkit/Samples/Save/SaveSlotsExample.cs
+示例	ToolkitDemo.cs	演示场景入口与弹窗控制器	Assets/UnityToolkit/Samples/ToolkitDemo.cs

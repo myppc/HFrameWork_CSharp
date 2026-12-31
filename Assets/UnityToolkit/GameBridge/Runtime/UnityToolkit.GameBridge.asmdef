@@ -1,0 +1,10 @@
+{
+  "name": "UnityToolkit.GameBridge",
+  "rootNamespace": "GameBridgeRuntime",
+  "references": [],
+  "includePlatforms": [],
+  "defineConstraints": [
+    "UNITY_EDITOR || DEVELOPMENT_BUILD"
+  ],
+  "autoReferenced": true
+}

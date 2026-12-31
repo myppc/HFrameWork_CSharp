@@ -1,0 +1,15 @@
+{
+  "name": "UnityToolkit.Editor",
+  "rootNamespace": "UnityToolkit.Editor",
+  "references": [
+    "UnityToolkit.Runtime",
+    "UnityEngine.UI",
+    "Unity.TextMeshPro",
+    "UnityEditor.UI"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true,
+  "noEngineReferences": false
+}

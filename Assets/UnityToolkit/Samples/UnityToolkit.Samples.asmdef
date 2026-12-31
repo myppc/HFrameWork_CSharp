@@ -1,0 +1,12 @@
+{
+  "name": "UnityToolkit.Samples",
+  "rootNamespace": "UnityToolkit.Samples",
+  "references": [
+    "UnityToolkit.Runtime",
+    "UnityEngine.UI",
+    "Unity.TextMeshPro"
+  ],
+  "includePlatforms": [],
+  "autoReferenced": true,
+  "noEngineReferences": false
+}

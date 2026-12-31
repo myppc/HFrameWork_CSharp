@@ -1,0 +1,11 @@
+{
+  "name": "UnityToolkit.Runtime",
+  "rootNamespace": "UnityToolkit",
+  "references": [
+    "UnityEngine.UI",
+    "Unity.TextMeshPro"
+  ],
+  "includePlatforms": [],
+  "autoReferenced": true,
+  "noEngineReferences": false
+}
